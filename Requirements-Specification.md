@@ -1,5 +1,5 @@
 Use Case Template
-
+  
 Use Case ID: 01.01  
 User Stories: 01.01.01, 01.06.01  
 Use Case Name: HabitAdd  
@@ -27,8 +27,8 @@ Extends:
 Related Artifacts:  
 Notes:  
 Open Issues:  
-
-
+  
+  
 Use Case ID: 01.02  
 User Stories: 01.03.01, 01.04.01, 01.05.01  
 Use Case Name: HabitView  
@@ -58,13 +58,13 @@ Extends:
 Related Artifacts:  
 Notes:  
 Open Issues:  
-
-
+  
+  
 Use Case ID: 01.03  
 User Stories: 01.02.01  
 Use Case Name: HabitSchedule  
 Participating Actors: App User, System  
-Goal: User adds or views a schedule of a selected habit 
+Goal: User adds or views a schedule of a selected habit  
 Trigger: User selects the schedule option  
 Precondition: User has logged in and knows the days of the week the habit is to be scheduled for  
 Postcondition: On success, habit schedule is displayed and any edits saved to the habit  
@@ -85,4 +85,26 @@ Extends:
 Related Artifacts:  
 Notes:  
 Open Issues:  
+  
+  
+Use Case ID: 01.04  
+User Stories: 01.07.01  
+Use Case Name: HabitToday  
+Participating Actors: App User, System  
+Goal: User views the habits that are scheduled for today  
+Trigger: User selects the today's habits option  
+Precondition: User has logged in   
+Postcondition: On success, system displays a list of today's habits to the user  
+Basic Flow:  
+1) System prompts user with main menu screen and to select an option
+2) User selects the today's habits option
+3) System displays the user's habits that are scheduled for today
 
+Exceptions:  
+Qualities:  
+Constraints:  
+Includes:  
+Extends:  
+Related Artifacts:  
+Notes:  
+Open Issues:  
