@@ -1,6 +1,6 @@
 Terms:  
-- A: explanation  
-- B: explanation
+A: explanation  
+B: explanation
 
 
 Related products:  
