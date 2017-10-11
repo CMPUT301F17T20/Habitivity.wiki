@@ -1,6 +1,7 @@
 Terms:  
-A: explanation  
-B: explanation
+Habit: an acquired behavior pattern regularly followed until it has become almost involuntary  
+User: a person who uses or operates something, especially a computer or other machine  
+
 
 
 Related products:  
