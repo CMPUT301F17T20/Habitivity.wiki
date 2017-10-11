@@ -1,1 +1,4 @@
-Define any special terminology in the application domain (i.e., not programming terms). Provide a list of useful informational references or links to related or competitive products. Enter this information in your team wiki. Please clearly state the open source license for your project.
+Define any special terminology in the application domain (i.e., not programming terms). Provide a list of useful informational references or links to related or competitive products.  
+
+
+This project uses the MIT License.
