@@ -58,3 +58,31 @@ Extends:
 Related Artifacts:  
 Notes:  
 Open Issues:  
+
+
+Use Case ID: 01.03  
+User Stories: 01.02.01  
+Use Case Name: HabitSchedule  
+Participating Actors: App User, System  
+Goal: User adds or views a schedule of a selected habit 
+Trigger: User selects the schedule option  
+Precondition: User has logged in and knows the days of the week the habit is to be scheduled for  
+Postcondition: On success, habit schedule is displayed and any edits saved to the habit  
+Basic Flow:  
+1) System prompts user with main menu screen and to select an option
+2) User selects the view habit option
+3) System displays the habits the user has made
+4) User selects the habit they wish to view
+5) System displays the details of the selected habit
+6) User selects the schedule the habit will follow
+7) System updates the schedule for the selected habit
+
+Exceptions: 
+Qualities:  
+Constraints:  
+Includes:  
+Extends:  
+Related Artifacts:  
+Notes:  
+Open Issues:  
+
