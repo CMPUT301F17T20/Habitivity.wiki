@@ -1,6 +1,6 @@
 Terms:  
 Habit: an acquired behavior pattern regularly followed until it has become almost involuntary  
-System: an application that provides a service to a user
+System: an application that provides a service to a user  
 User: a person who uses or operates something, especially a computer or other machine  
 
 
