@@ -1,12 +1,19 @@
 Use Case Template
 
 Use Case ID: 01.01
+
 Use Case Name: Habit Add
+
 Participating Actors: App User, System
+
 Goal: User adds a habit to their profile
+
 Trigger: User selects the add habit option
+
 Precondition: User has logged in and knows the title, reason, and start date of the habit they wish to create
+
 Postcondition: On success, habit is created and is displayed in the list of habits
+
 Basic Flow:
 1) System prompts user with main menu screen and to select an option
 2) User selects the add habit option
