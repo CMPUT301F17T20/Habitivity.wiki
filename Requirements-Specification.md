@@ -28,7 +28,8 @@ Related Artifacts:
 Notes:  
 Open Issues:  
   
-  
+___    
+
 Use Case ID: 01.02  
 User Stories: 01.03.01, 01.04.01, 01.05.01  
 Use Case Name: HabitView  
@@ -59,6 +60,7 @@ Related Artifacts:
 Notes:  
 Open Issues:  
   
+___  
   
 Use Case ID: 01.03  
 User Stories: 01.02.01  
@@ -86,6 +88,7 @@ Related Artifacts:
 Notes:  
 Open Issues:  
   
+___  
   
 Use Case ID: 01.04  
 User Stories: 01.07.01  
@@ -108,3 +111,31 @@ Extends:
 Related Artifacts:  
 Notes:  
 Open Issues:  
+  
+___  
+  
+Use Case ID: 01.05  
+User Stories: 01.08.01  
+Use Case Name: HabitStatus  
+Participating Actors: App User, System  
+Goal: User views the status indicator for a given habit  
+Trigger: User selects the habit status option  
+Precondition: User has logged in  
+Postcondition: On success, the status indication for the selected habit is displayed  
+Basic Flow:  
+1) System prompts user with main menu screen and to select an option
+2) User selects the view habit option
+3) System displays the habits the user has made
+4) User selects the status option for a given habit
+5) System displays a diagram representing the how closely the user if following the schedule of the given habit
+
+Exceptions:  
+Qualities:  
+Constraints:  
+Includes:  
+Extends:  
+Related Artifacts:  
+Notes:  
+Open Issues:  
+  
+___  
