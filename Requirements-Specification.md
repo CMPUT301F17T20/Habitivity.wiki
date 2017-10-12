@@ -320,7 +320,7 @@ Basic Flow:
 4) User may click the allow or deny request button.
 5) Screen displays all active follows below the requests alphabetically.
 
-Exceptions:
+Exceptions:  
 5.4) System is not online  
 5.5) The requesting user no longer exists  
 5.6) There are no requests  
