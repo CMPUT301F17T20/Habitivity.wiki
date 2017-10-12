@@ -260,6 +260,81 @@ Notes:
 Open Issues:  
   
 ___  
+
+Use Case ID: 05.01
+User Stories: 05.01.01, 05.03.01
+Use Case Name: FollowedUsers
+Participating Actors: App User, System, User Database
+Goal: User can request to follow the status of all of another users habits by Username lookup, 
+when that user grants permission, displays their habit statuses ordered by participant identifier 
+and then habit title with all followed user habits. Followed users recent events for each habits are
+displayed reverse chronoligically by most recent event in a list. 
+Trigger: User selects the Follows button on the the Habit listview mainscreen
+Precondition: User is online
+Postcondition: A view displays all recent habit events of users the current user is following, and 
+displays all followed user habits below as a list by user and habit alphabetically,
+with an unfollow button beside each username. When clicked these statuses or events 
+are displayed in detail or isolation.
+Basic Flow:
+1) System displays the followed users screen
+2) User may select the follow requests or add requests button
+3) System indicates a follow has been granted or requested for the user
+   near the add requests and follow requests button
+4) User may select a folowed habit status or habit event to view.
+5) When clicked a followed users status or event is displayed in isolation
+6) When clicked the add follow button prompts an obtion to type in a username
+7) When the user clicks 'Add' the users follow request is sent to the named users account
+8) When a user clicks unfollow, the user is prompted to confirm the unfollow 
+9) Unfollowed user events and habit statuses are no longer displayed.
+
+Exceptions:
+5) System is not online
+5.1) No followed habit events exist
+5.2) Followed users have no habit statuses
+5.3) System displays an error for non-existent user
+
+Qualities:
+Constraints:
+Includes:
+Extends:
+Related Artifacts:
+Notes:
+Open Issues:
+___
+
+Use Case ID: 05.02
+User Stories: 05.01.01, 05.02.01
+Use Case Name: RequestView
+Participating Actors: App User, System, Requesting App Users
+Goal: User can grant a another users request to follow the status of all of the users habits,
+when that user grants permission, the users online data for their habits and statuses are viewable
+within the the following user's Follow User Screen.
+Trigger: User selects the Follow Requests button on the Followed Users screen
+Precondition: User is online and on the Followed Users screen 
+Postcondition: A view displays all recent habit follow requests with the option to deny or allow, 
+and below displays the username of all users following that user chronologically.
+Basic Flow:
+1) System displays the follow Requests screen 
+2) Screen displays a list of recieved requests reverse chronilogically
+3) User may select a request.
+4) User may click the allow or deny request button.
+5) Screen displays all active follows below the requests alphabetically.
+
+Exceptions:
+5.4) System is not online
+5.5) The requesting user no longer exists
+5.6) There are no requests
+5.3) There are no followers
+
+Qualities:
+Constraints:
+Includes:
+Extends:
+Related Artifacts:
+Notes:
+Open Issues:
+
+___
   
 Use Case ID: 06.01  
 User Stories:  06.02.01  
@@ -282,8 +357,7 @@ Extends:
 Related Artifacts:  
 Notes:  
 Open Issues:  
-  
-___  
+___
   
 Use Case ID: 06.02  
 User Stories:  06.03.01  
