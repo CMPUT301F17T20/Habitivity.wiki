@@ -169,4 +169,35 @@ Notes:
 Open Issues:  
   
 ___    
+   
+Use Case ID: 02.02  
+User Stories: 02.04.01, 02.05.01, 02.06.01  
+Use Case Name: EventView  
+Participating Actors: App User, System  
+Goal: User can view the details of a given habit as well as edit the details or delete it  
+Trigger: User selects the view habit events option  
+Precondition: User has logged in   
+Postcondition: On success, habit event details are displayed, any edits are saved or the habit is deleted if chosen  
+Basic Flow:  
+1) System prompts user with main menu screen and to select an option
+2) User selects the view habit events option
+3) System displays the habit events the user has made
+4) User selects the habit event they wish to view
+5) System displays the details of the selected habit event
+6) User may enter changes to the details of the habit event to save or select the delete option
+7) System updates the details of the habit event saved for the user or deletes the habit event
 
+Exceptions:  
+6) If user input is invalid or the supplied image is larger than 65 K-bytes  
+6.1) System displays an error  
+6.2) System returns to step 6  
+
+Qualities:  
+Constraints:  
+Includes:  
+Extends:  
+Related Artifacts:  
+Notes:  
+Open Issues:  
+  
+___    
