@@ -288,9 +288,9 @@ Basic Flow:
 9) Unfollowed user events and habit statuses are no longer displayed.  
 
 Exceptions:  
-5) System is not online
-5.1) No followed habit events exist
-5.2) Followed users have no habit statuses
+5) System is not online  
+5.1) No followed habit events exist  
+5.2) Followed users have no habit statuses  
 5.3) System displays an error for non-existent user  
 
 Qualities:  
@@ -321,10 +321,10 @@ Basic Flow:
 5) Screen displays all active follows below the requests alphabetically.
 
 Exceptions:
-5.4) System is not online
-5.5) The requesting user no longer exists
-5.6) There are no requests
-5.3) There are no followers
+5.4) System is not online  
+5.5) The requesting user no longer exists  
+5.6) There are no requests  
+5.3) There are no followers  
 
 Qualities:  
 Constraints:  
