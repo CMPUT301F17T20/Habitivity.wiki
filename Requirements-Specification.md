@@ -1,4 +1,4 @@
-Use Case Template
+Use Cases  
   
 Use Case ID: 01.01  
 User Stories: 01.01.01, 01.06.01  
@@ -139,3 +139,34 @@ Notes:
 Open Issues:  
   
 ___  
+
+Use Case ID: 02.01  
+User Stories: 02.01.01, 02.02.01, 02.03.01, 02.07.01  
+Use Case Name: EventAdd  
+Participating Actors: App User, System  
+Goal: User adds a habit event to their profile  
+Trigger: User selects the add habit event option  
+Precondition: User has logged in   
+Postcondition: On success, habit event is created  
+Basic Flow:  
+1) System prompts user with main menu screen and to select an option
+2) User selects the add habit event option
+3) System prompts the user to optionally add a comment and/or photograph to the event
+4) User can optionally enter a comment and/or submit a photograph to attach to the event
+5) System uses the given information to create a new habit event for the user
+
+Exceptions:  
+4) If user input is invalid or the supplied image is larger than 65 K-bytes  
+4.1) System displays an error  
+4.2) System returns to step 4  
+
+Qualities:  
+Constraints:  
+Includes:  
+Extends:  
+Related Artifacts:  
+Notes:  
+Open Issues:  
+  
+___    
+
