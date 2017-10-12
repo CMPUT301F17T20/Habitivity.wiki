@@ -4,15 +4,18 @@ Project Part 4:
 -HabitToday  
 -HabitSchedule  
 -HabitStatus  
--Profile
+-CreateProfile  
   
    
 Project Part 5:  
 -EventAdd  
 -EventView  
--History  
--Following/Sharing  
--Geolocation  
--Offline  
+-HistoryView  
+-FollowedUsers  
+-RequestView  
+-MapDisplayHistory  
+-MapDisplayFollowing  
+-MapHighlightNearby    
+-OfflineBehavior  
 -Wow factor  
 
