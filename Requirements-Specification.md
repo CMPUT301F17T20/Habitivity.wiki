@@ -262,7 +262,7 @@ Open Issues:
 ___  
   
 Use Case ID: 06.01  
-User Stories:  06.02.01
+User Stories:  06.02.01  
 Use Case Name: MapDisplayHistory  
 Participating Actors: App User, System  
 Goal: Display a map to the user that displays all of the habit events with locations that fit the given filter  
@@ -286,7 +286,7 @@ Open Issues:
 ___  
   
 Use Case ID: 06.02  
-User Stories:  06.03.01
+User Stories:  06.03.01  
 Use Case Name: MapDisplayFollowing 
 Participating Actors: App User, System  
 Goal:  Display a map to the user that displays all of the recent events of users the user in question follows  
