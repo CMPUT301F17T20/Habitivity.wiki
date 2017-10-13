@@ -4,13 +4,17 @@ HistoryView: In HistoryView, the user accesses their past events in reverse chro
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistALL.png)
 
 The dropdown Habit filter, and keyword search, with resulting events for keyword and filter "B" showing two "B habit" events:
+
+![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistSearch.png?raw=true)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistFind.png)
 
 The result when the keyword "t-rex..." and filter for habit named "c" shows no result:
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistNoresult.png?raw=true)
 
-![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistSearch.png?raw=true)
+MapDisplayFollowing: when one clicks view map on the Follows page, the map pops up with all recent events created witha current location highlighted. A user may also select "within 5km" to see those Followed events that only occur within 5km of the users current location, if they have location services on:
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityFollowMapHighlight.png?raw=true)
+
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityFollowRequests.png?raw=true)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEdit.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEvent.png)
