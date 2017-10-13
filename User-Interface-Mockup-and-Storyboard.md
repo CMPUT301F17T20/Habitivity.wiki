@@ -28,6 +28,7 @@ EventEdit and EventView: When a habit Event is selected to view from the main me
 A habit event once an image and current location has been added, with prompts in the edit page which request the users location service, camera, or photos:
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEventwImages.png)
+
 EventEdit: Edit/add the comment, set the image and the location and event habit type:
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEventEdit.png)
@@ -80,7 +81,7 @@ MainMenuView: When the user has selected a habit they can choose to edit or view
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityMMeditView.png)
 
-follwedUsers: After clicking the plus in the main menu for the My follows row, a user can view the full list of his follows, listed alphabetically by user and then by habit, it also includes the followed users most recent events, which can be viewed on the map when the view map button is selected. User can request to follow the status of all of another users habits by Username lookup, when that user grants permission, displays their habit statuses ordered by participant identifier and then habit title with all followed user habits. Followed users recent events for each habits are displayed reverse chronologically by most recent event in a list. a user may also click on a another users habit to view its status diagram:
+followedUsers: After clicking the plus in the main menu for the My follows row, a user can view the full list of his follows, listed alphabetically by user and then by habit, it also includes the followed users most recent events, which can be viewed on the map when the view map button is selected. User can request to follow the status of all of another users habits by Username lookup, when that user grants permission, displays their habit statuses ordered by participant identifier and then habit title with all followed user habits. Followed users recent events for each habits are displayed reverse chronologically by most recent event in a list. a user may also click on a another users habit to view its status diagram:
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityMyFollows.png)
 
