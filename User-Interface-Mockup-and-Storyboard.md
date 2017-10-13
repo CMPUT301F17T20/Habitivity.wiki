@@ -23,11 +23,17 @@ HabitEdit and HabitSchedule: When a user highlights a habit from the main page a
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEdit.png)
 
-EventView EventEdit: When a habit Event is selected to view from the main menu or from the event history, the user is given the option to add an image and the users current location if not set during creation, or edit all including the 20 character comment:
+EventEdit and EventView: When a habit Event is selected to view from the main menu or from the event history, the user is given the option to add an image and the users current location if not set during creation, or edit all including the 20 character comment:
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEvent.png)
-![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEventEdit.png)
-A habit event once an image and current location has been added, with prompts in the edit page which request the users location service, camera, or photos.
+A habit event once an image and current location has been added, with prompts in the edit page which request the users location service, camera, or photos:
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEventwImages.png)
+EventEdit: Edit/add the comment, set the image and the location and event habit type:
+
+![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEventEdit.png)
+
+
 
 EventAdd: When a user clicks the greyed empty square with the white plus in the Today's Events Recent Events list on the main menu, the user can create a new event for a habit which they have completed. the user can then select from the drop down menu the habit type for which the event has accomplished, add an image and current location with the appropriate photos or camera, and current location access request. The user can then add an optional comment of 20 characters for their event, and save:
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEventNew.png)
