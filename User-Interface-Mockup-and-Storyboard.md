@@ -12,10 +12,13 @@ The result when the keyword "t-rex..." and filter for habit named "c" shows no r
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistNoresult.png?raw=true)
 
 MapDisplayFollowing: when one clicks view map on the Follows page, the map pops up with all recent events created witha current location highlighted. A user may also select "within 5km" to see those Followed events that only occur within 5km of the users current location, if they have location services on:
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityFollowMapHighlight.png?raw=true)
 
+RequestView: When the user selects the follow requests button on the FollowedUsers page, the menu displays a list of pending follow requests they made, followed by requests to follow them by other users which they can accept or deny, and then a list of the users following them, with the options to stop them from following:
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityFollowRequests.png?raw=true)
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEdit.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEvent.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEventEdit.png)
