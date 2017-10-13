@@ -99,7 +99,7 @@ Loadingview: if the username is taken then the following prompt is displayed and
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityUSERTAKEN.png)
 
-## Storyboard
+# Storyboard
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/loading-screens.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/historyscreens.png)
