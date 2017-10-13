@@ -38,8 +38,15 @@ EventEdit: Edit/add the comment, set the image and the location and event habit 
 EventAdd: When a user clicks the greyed empty square with the white plus in the Today's Events Recent Events list on the main menu, the user can create a new event for a habit which they have completed. the user can then select from the drop down menu the habit type for which the event has accomplished, add an image and current location with the appropriate photos or camera, and current location access request. The user can then add an optional comment of 20 characters for their event, and save:
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEventNew.png)
 
+HabitAdd: When a user clicks the addhabit button displayed when a habit is not selected, the user can create a new habit which they want to complete. the user can then choose a color as the backdrop for that habit and it's events, they can type a name and reason for the habit in the text boxes, as well as select the days of the week for that habit, and save:
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitNew.png)
+
+HabitStatus and HabitSchedule: when the user clicks the view habit button at the bottom of the screen once a habit is selected in the main menu or the all Habit's HabitView page, the user can view a habit with the option to delete or edit, and see the the status of the habit and what events of the week have been completed indicating the users success in following their habit. The page lists the start date when the habit was created, the days which the user chose to do the habit, and the reason for the habit:
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitStatus.png)
+
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitViewALL.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHistoryMapHighlight.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityLOADED.png)
