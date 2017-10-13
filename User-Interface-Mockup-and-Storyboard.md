@@ -96,3 +96,8 @@ Loadingview: If user clicks to access a view that requires online data and the u
 Loadingview: if the username is taken then the following prompt is displayed and the user is returned to the new user page once they press okay;
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityUSERTAKEN.png)
+
+![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/loading-screens.png)
+![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/historyscreens.png)
+![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/mapscreens.png)
+
