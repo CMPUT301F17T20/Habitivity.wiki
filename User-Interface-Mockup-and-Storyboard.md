@@ -1,3 +1,5 @@
+# Interface Mockup:
+
 HistoryView: In HistoryView, the user accesses their past events in reverse chronological order. Then one can click on one to view it's details and edit, or they can use the searchbar. By selecting the searchbar, the user can filter their Habit events by habit via the dropdown list, or type a keyword to search for in the saved events comment text.
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistALL.png)
 
@@ -96,6 +98,8 @@ Loadingview: If user clicks to access a view that requires online data and the u
 Loadingview: if the username is taken then the following prompt is displayed and the user is returned to the new user page once they press okay;
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityUSERTAKEN.png)
+
+## Storyboard
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/loading-screens.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/historyscreens.png)
