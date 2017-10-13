@@ -404,3 +404,53 @@ Extends:
 Related Artifacts:  
 Notes:  
 Open Issues:  
+___
+Use Case ID: 07.01
+User Stories: 07.01.01
+Use Case Name: GoOffline
+Participating Actors: App User, System
+Goal: To manipulate habits including, but not limited to, adding, editting, and deleting habit events without connectivity; upon reconnection, events are synchronized.
+Trigger: User disconnects from wifi and/or mobile data network.
+Precondition: Wifi and/or mobile data interrupt.
+Postcondition: Added, editted, and deleted habits synchronize and become parallel to remote server data.
+Basic Flow:
+1) Wifi and/or mobile data interruption.
+1.1) Added habit data stored client side.
+1.1.1) Added habit data ID marked in client side data container.
+1.2) Editted habit data revisions are stored client side.
+1.2.1) Editted habit data ID stored in client side data container.
+1.3) Deleted data removed from client side container.
+1.3.1) Deleted habit data ID stored in a client side data container.
+2) Wifi and/or mobile data connectivity resumes.	
+2.1) IDs marked in added data container pushed server side.
+2.2) IDs marked in editted data container checked and compared for data discrepancies.
+2.2.1) If client side data matches server side data,
+2.2.1.1) client side data pushed server side and overwrites container.
+2.3) IDs marked in deleted data container are checked server side to see if they exist.
+2.2.1) If data ID exists server side, remove  data.
+2.4) Clear all ID containers.
+
+Exceptions:
+1) Stability  check.
+1.1) If connectivity is intermittent, data push does not occur to prevent data corruption.
+2) Data use check.
+2.1) Check if user has allowed for data use or not.
+2.1.1) If data use is prohibited, must wait for WiFi connection before synchronizing.
+3) validation check.
+3.1) if date of data additions, changes, or deletions are dated earlier than server side data for the same IDs.
+3.1.1) Prompt user, asking if they want to push data anyways.
+3.1.1.1) If accepted, push client side data to server side.
+3.1.1.2) If denied, discard client side data, and download server side data.
+
+Qualities:
+Constraints:
+Includes:
+Extends:
+Related Artifacts:
+Notes:
+Open Issues:
+1) US 07.01.01 will require the use of the following frameworks: 
+1.1) ContentProvider, which  stores data. 
+1.2) SyncAdapter, which  bridges the client to server. This allows the user to obtain server data to be put into the ContentProvider. 
+1.3) ContentResolver, which allows synchronization of the SyncAdapter and ContentProviders.
+2) ContentProvider must be checked for a unique identifier, this is done under the ContentAuthority framework.
