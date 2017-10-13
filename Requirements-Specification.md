@@ -437,7 +437,7 @@ Exceptions:
 2) Data use check.  
 2.1) Check if user has allowed for data use or not.   
 2.1.1) If data use is prohibited, must wait for WiFi connection before synchronizing.   
-3)validation check.   
+3) validation check.   
 3.1) If date of data additions, changes, or deletions are dated earlier than server side data for the same IDs.   
 3.1.1) Prompt user, asking if they want to push data anyways.   
 3.1.1.1) If accepted, push client side data to server side.   
