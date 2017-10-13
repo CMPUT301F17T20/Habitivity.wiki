@@ -1,1 +1,1 @@
-Welcome to the Habitivity wiki!
+![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habtivity_logo2.jpg)
