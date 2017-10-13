@@ -75,8 +75,11 @@ MainMenuView and HabitToday and RecentHabits today: In the main menu two unique 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityMMeditView.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityMyFollows.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityNEWUSER.png)
+
+OfflineView: The display when the user loses connectivity and can use the app in offline mode
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivitySWITCHEDOFFLINE.png)
 
-UserTakenView: The display when trying to create a new profile and the username already exists
+UserTakenView: The display when trying to create a new profile and the username already exists  
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityUSERTAKEN.png)
