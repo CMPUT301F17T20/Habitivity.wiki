@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habtivity_logo3_300px.jpg)
+![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habtivity_logo3_300px.png)
