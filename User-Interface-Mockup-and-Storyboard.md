@@ -83,3 +83,12 @@ OfflineView: The display when the user loses connectivity and can use the app in
 UserTakenView: The display when trying to create a new profile and the username already exists  
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityUSERTAKEN.png)
+
+Storyboard of starting app and initial loading screen
+
+![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/loading-screens.png)
+
+Storyboard of searching through HistoryView 
+
+![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/historyscreens.png)
+
