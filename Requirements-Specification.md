@@ -421,7 +421,7 @@ Basic Flow:
 1.2.1) Editted habit data ID stored in client side data container.
 1.3) Deleted data removed from client side container.
 1.3.1) Deleted habit data ID stored in a client side data container.
-2) Wifi and/or mobile data connectivity resumes.	
+2) Wifi and/or mobile data connectivity resumes.
 2.1) IDs marked in added data container pushed server side.
 2.2) IDs marked in editted data container checked and compared for data discrepancies.
 2.2.1) If client side data matches server side data,
