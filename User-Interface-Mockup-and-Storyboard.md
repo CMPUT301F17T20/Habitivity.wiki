@@ -2,9 +2,11 @@ Diagram the layout of your main user interface and major dialogs, with comments 
 
 HistoryView: In HistoryView, the user accesses their past events in reverse chronological order. Then one can click on one to view it's details and edit, or they can use the searchbar. By selecting the searchbar, the user can filter their Habit events by habit via the dropdown list, or type a keyword to search for in the saved events comment text.
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistALL.png)
+
 The dropdown Habit filter, and keyword search, with resulting events for keyword and filter "B" showing two "B habit" events:
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistFind.png)
-The result when the keyword "t-rex..." and filter for habit named "c" show no result:
+
+The result when the keyword "t-rex..." and filter for habit named "c" shows no result:
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistNoresult.png?raw=true)
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistSearch.png?raw=true)
