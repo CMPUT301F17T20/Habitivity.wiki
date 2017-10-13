@@ -36,6 +36,7 @@ EventEdit: Edit/add the comment, set the image and the location and event habit 
 
 
 EventAdd: When a user clicks the greyed empty square with the white plus in the Today's Events Recent Events list on the main menu, the user can create a new event for a habit which they have completed. the user can then select from the drop down menu the habit type for which the event has accomplished, add an image and current location with the appropriate photos or camera, and current location access request. The user can then add an optional comment of 20 characters for their event, and save:
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEventNew.png)
 
 HabitAdd: When a user clicks the addhabit button displayed when a habit is not selected, the user can create a new habit which they want to complete. the user can then choose a color as the backdrop for that habit and it's events, they can type a name and reason for the habit in the text boxes, as well as select the days of the week for that habit, and save:
@@ -47,7 +48,11 @@ HabitStatus and HabitSchedule: when the user clicks the view habit button at the
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitStatus.png)
 
 
+AllHabitView: When the user selects the gray plus to the right of the All habits row on the main menu the user enters the Habitview to View all Habits. A user sees the key details of the habit name, reason, days, and start time, as well the time of the last event completed. A user may click on a habit to go to it's status page or edit its details:
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitViewALL.png)
+
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHistoryMapHighlight.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityLOADED.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityLOADINGonline.png)
