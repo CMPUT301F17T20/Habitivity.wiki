@@ -1,1 +1,2 @@
 Diagram the layout of your main user interface and major dialogs, with comments describing the important elements. Also, provide one storyboard sequence for a non-trivial but coherent scenario of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Enter this information in your team wiki.
+![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistALL.png)
