@@ -1,5 +1,3 @@
-Diagram the layout of your main user interface and major dialogs, with comments describing the important elements. Also, provide one storyboard sequence for a non-trivial but coherent scenario of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Enter this information in your team wiki.
-
 HistoryView: In HistoryView, the user accesses their past events in reverse chronological order. Then one can click on one to view it's details and edit, or they can use the searchbar. By selecting the searchbar, the user can filter their Habit events by habit via the dropdown list, or type a keyword to search for in the saved events comment text.
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityEventHistALL.png)
 
