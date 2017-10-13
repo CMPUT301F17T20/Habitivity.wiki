@@ -404,7 +404,8 @@ Extends:
 Related Artifacts:  
 Notes:  
 Open Issues:  
-___
+___  
+  
 Use Case ID: 07.01
 User Stories: 07.01.01
 Use Case Name: GoOffline
