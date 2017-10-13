@@ -9,5 +9,8 @@ User: a person who uses or operates something, especially a computer or other ma
 
 Related products:  
 - [HabitHub](https://play.google.com/store/apps/details?id=com.rstudioz.habits)  
+- [Loop - Habit Tracker](https://play.google.com/store/apps/details?id=org.isoron.uhabits&hl=en)
+- [Productive - Habit Tracker](https://itunes.apple.com/us/app/productive-habit-tracker/id983826477?mt=8)
+  
 
 This project uses the MIT License.
