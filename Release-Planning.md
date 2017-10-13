@@ -1,4 +1,5 @@
 Project Part 4:  
+-UserLogin
 -HabitAdd  
 -HabitView  
 -HabitToday  
@@ -16,6 +17,6 @@ Project Part 5:
 -MapDisplayHistory  
 -MapDisplayFollowing  
 -MapHighlightNearby    
--OfflineBehavior  
+-GoOffline  
 -Wow factor  
 
