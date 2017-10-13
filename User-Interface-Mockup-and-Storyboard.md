@@ -19,7 +19,11 @@ RequestView: When the user selects the follow requests button on the FollowedUse
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityFollowRequests.png?raw=true)
 
+HabitEdit and HabitSchedule: When a user highlights a habit from the main page and clicks the edit habit button or clicks the edit habit button from the Status view page the user can edit the name, colour, reason and scheduled days of a particular habit they've created:
+
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEdit.png)
+
+EventView: When a habit 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEvent.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEventEdit.png)
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityHabitEventNew.png)
