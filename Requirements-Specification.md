@@ -1,30 +1,24 @@
 Use Cases  
   
-Use Case ID: 00.01  
-User Stories:    
-Use Case Name: UserLogin  
-Participating Actors: App User, System  
-Goal: Login user into their profile  
-Trigger: User runs the app  
-Precondition: User knows their login username  
-Postcondition: On success, the user is logged in.  
-Basic Flow:  
-1) System prompts user with the login screen  
-2) User inputs their username and selects the login button  
-3) System displays the main menu screen for the user   
-  
-Exceptions:  
-3) If the user's username is invalid  
-3.1) System displays an error  
-3.2) System returns to step 3  
-  
-Qualities:  
-Constraints:  
-Includes:  
-Extends:  
-Related Artifacts:  
-Notes:  
-Open Issues:  
+
+| Use Case ID | 00.01 |  
+| :--- | :--- |  
+|**User Stories** |   |  
+|**Use Case Name** | UserLogin | 
+|**Participating Actors** | App User, System  |
+|**Goal**| Login user into their profile  |
+|**Trigger**| User runs the app  |
+|**Precondition**| User knows their login username | 
+|**Postcondition**| On success, the user is logged in.  |
+|**Basic Flow** |  1) System prompts user with the login screen  <br> 2) User inputs their username and selects the login button  <br> 3) System displays the main menu screen for the user  |   
+|**Exceptions** | 3) If the user's username is invalid  <br> 3.1) System displays an error  <br> 3.2) System returns to step 3  |  
+|**Qualities**|  
+|**Constraints**|  
+|**Includes**|  
+|**Extends**|  
+|**Related Artifacts**|  
+|**Notes**|  
+|**Open Issues**| 
   
 ___    
     
