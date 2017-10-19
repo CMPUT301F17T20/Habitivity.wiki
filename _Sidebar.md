@@ -1,10 +1,12 @@
-Project Part 2  
+**Project Part 2**  
+  
 [Requirements Specification](https://github.com/CMPUT301F17T20/Habitivity/wiki/Requirements-Specification)  
 [User Interface Mockup and Storyboard](https://github.com/CMPUT301F17T20/Habitivity/wiki/User-Interface-Mockup-and-Storyboard)  
 [Release Planning](https://github.com/CMPUT301F17T20/Habitivity/wiki/Release-Planning)  
 [Glossary and Information Sources](https://github.com/CMPUT301F17T20/Habitivity/wiki/Glossary-and-Information-Sources)
 
-Project Part 3  
+**Project Part 3**  
+  
 [Addressing Feedback](https://github.com/CMPUT301F17T20/Habitivity/wiki/Addressing-Feedback)  
 [Object-Oriented Analysis and Design](https://github.com/CMPUT301F17T20/Habitivity/wiki/Object-Oriented-Analysis-and-Design)  
 [Unit Testing](https://github.com/CMPUT301F17T20/Habitivity/wiki/Unit-Testing)
