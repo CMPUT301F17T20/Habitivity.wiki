@@ -9,5 +9,5 @@
   
 [Addressing Feedback](https://github.com/CMPUT301F17T20/Habitivity/wiki/Addressing-Feedback)  
 [Object-Oriented Analysis and Design](https://github.com/CMPUT301F17T20/Habitivity/wiki/Object-Oriented-Analysis-and-Design)  
-[Unit Testing](https://github.com/CMPUT301F17T20/Habitivity/wiki/Unit-Testing)
+[Unit Testing](https://github.com/CMPUT301F17T20/Habitivity/wiki/Unit-Testing)  
 [UML](https://github.com/CMPUT301F17T20/Habitivity/wiki/UML)
