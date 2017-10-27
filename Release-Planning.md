@@ -1,16 +1,16 @@
 Project Part 4:  
+-CreateProfile 
 -UserLogin  
 -HabitAdd  
 -HabitView  
 -HabitToday  
 -HabitSchedule  
 -HabitStatus  
--CreateProfile  
+-EventAdd  
+-EventView  
   
    
 Project Part 5:  
--EventAdd  
--EventView  
 -HistoryView  
 -FollowedUsers  
 -RequestView  
