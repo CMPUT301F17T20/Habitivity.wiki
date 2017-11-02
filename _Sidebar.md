@@ -13,3 +13,9 @@
 [UML](https://github.com/CMPUT301F17T20/Habitivity/wiki/UML)
 
 **Project Part 4**
+
+[Addressing Feedback](https://github.com/CMPUT301F17T20/Habitivity/wiki/Addressing-Feedback-(pt-4))  
+[Test Cases](https://github.com/CMPUT301F17T20/Habitivity/wiki/Test-Cases)
+[Object-Oriented Design](https://github.com/CMPUT301F17T20/Habitivity/wiki/Object-Oriented-Design)
+[Release Planning](https://github.com/CMPUT301F17T20/Habitivity/wiki/Release-Planning-(part-4))
+[Reuse Statement](https://github.com/CMPUT301F17T20/Habitivity/wiki/Reuse-Statement)
