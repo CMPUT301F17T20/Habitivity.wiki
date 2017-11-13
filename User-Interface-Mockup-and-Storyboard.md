@@ -1,4 +1,7 @@
 # Interface Mockup:
+![](https://raw.githubusercontent.com/CMPUT301F17T20/Habitivity/master/habitivity/UIdiagramArrows.png)
+
+Without arrows:
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/UIdiagram.png)
 
