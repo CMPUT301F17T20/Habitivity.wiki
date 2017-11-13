@@ -8,4 +8,4 @@ OOAD:
 
 Unit Testing:
 
-1. write test case for workflows, for example whether your application returns habit events with chronological order.
+1. Updated unit tests can be found here: [Link](https://github.com/CMPUT301F17T20/Habitivity/tree/master/app/src/test/java/main/habitivity)
