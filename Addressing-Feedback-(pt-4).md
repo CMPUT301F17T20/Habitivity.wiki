@@ -1,6 +1,6 @@
 Mockup: 
 
-1. Updated Mockup can found (here)[https://github.com/CMPUT301F17T20/Habitivity/wiki/User-Interface-Mockup-and-Storyboard]  
+1. Updated Mockup can found [here](https://github.com/CMPUT301F17T20/Habitivity/wiki/User-Interface-Mockup-and-Storyboard)  
   
 OOAD:
   
