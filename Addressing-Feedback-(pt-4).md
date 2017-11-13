@@ -1,9 +1,9 @@
-Addressing Feedback: 
+Mockup: 
 
-1. use arrow or highlight the options in mockup to clearly understand the UI. This feedback is unaddressed.
-
+1. Updated Mockup can found (here)[https://github.com/CMPUT301F17T20/Habitivity/wiki/User-Interface-Mockup-and-Storyboard]  
+  
 OOAD:
-
+  
 1. Label the inheritance and aggregation in the controller-activity part of your UML
 
 Unit Testing:
