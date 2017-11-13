@@ -1,1 +1,1 @@
-Provide unit tests for your model classes. Provide intent tests for the use cases you support. Deliver the test code to your source repository. If you have test data files, also include those.
+Test files can be found here: [Link](https://github.com/CMPUT301F17T20/Habitivity/tree/master/app/src/test/java/main/habitivity)
