@@ -5,6 +5,8 @@ Without arrows:
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/UIdiagram.png)
 
+Layouts to redesign or remove:
+
 MainMenuView and HabitToday and RecentHabits today: In the main menu two unique columns are featured at the top, the list of the habits for today and events accomplished today (These may further be integrated in a later version as a Habit for today can be accomplished and turned into a recent event).  The menu further includes a short version of the other user lists, including All My Habit's (Habitsview), Event History, and My follows (FollowedUsers page). all these pages can be accessed via. pressing the grey plus button by each row. At the bottom of the screen right the is a button to activate the addHabit screen to add a new habit. Furthermore, the user can prompt the edit or view habit/event status option buttons by selecting one of the habit event icons:
 
 ![](https://github.com/CMPUT301F17T20/Habitivity/blob/master/habitivity/HabitivityMMFollowsEventhistory.png)
