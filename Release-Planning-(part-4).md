@@ -1,1 +1,9 @@
-Plan the major use cases and user stories that need to be done for project part 5. This plan will likely evolve and should be maintained up-to-date in your team wiki. It should be clear from the plan the progress towards satisfying all the specified requirements.
+Project Part 5:
+-HistoryView
+-FollowedUsers
+-RequestView
+-MapDisplayHistory
+-MapDisplayFollowing
+-MapHighlightNearby
+-GoOffline
+-Wow factor
