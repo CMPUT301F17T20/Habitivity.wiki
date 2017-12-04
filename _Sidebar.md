@@ -22,7 +22,7 @@
   
 **Project Part 5**
   
-[Addressing Feedback](https://github.com/CMPUT301F17T20/Habitivity/wiki/Addressing-Feedback-(pt-4))  
+[Addressing Feedback](https://github.com/CMPUT301F17T20/Habitivity/wiki/Addressing-Feedback-(pt5))  
 [Test Cases](https://github.com/CMPUT301F17T20/Habitivity/wiki/Test-Cases)  
 [Requirements Specification](https://github.com/CMPUT301F17T20/Habitivity/wiki/Requirements-Specification)  
 [Object-Oriented Design](https://github.com/CMPUT301F17T20/Habitivity/wiki/Object-Oriented-Design)  
