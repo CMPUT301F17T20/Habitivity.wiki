@@ -327,3 +327,23 @@ ___
 |**Related Artifacts**|  
 |**Notes**|  
 |**Open Issues**| 1) US 07.01.01 will require the use of the following imports: <br> a) ContentProvider framework, which  stores data <br> b) SyncAdapter framework, which  bridges the client to server. This allows the user to obtain server data to be put into the ContentProvider <br> c) ContentResolver frameworkwhich allows synchronization of the SyncAdapter and the ContentProvider <br> 2) ContentProvider must be checked for a unique identifier, this is done under the ContentAuthority framework |  
+___  
+  
+| Use Case ID | 08.01 |  
+| :--- | :--- |    
+|**User Stories**| n/a  |
+|**Use Case Name**| Wow Factor  |
+|**Participating Actors**| App User, System  |
+|**Goal**| Display level status for user's habits  |
+|**Trigger**| User logins and goes to the main menu  |
+|**Precondition**| User is at the main menu and logged in  |
+|**Postcondition**| All habits are shown with bronze, silver or gold medal indicating their level  |
+|**Basic Flow**| 1) System displays the main menu screen with their habits and medals  <br> 2) User selects a habit to view information <br> 3) System displays information of that habit and its last event |
+|**Exceptions**|  
+|**Qualities**|  
+|**Constraints**|  
+|**Includes**|  
+|**Extends**|  
+|**Related Artifacts**|  
+|**Notes**|  
+|**Open Issues**|  
