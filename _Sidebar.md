@@ -28,4 +28,4 @@
 [Object-Oriented Design](https://github.com/CMPUT301F17T20/Habitivity/wiki/Object-Oriented-Design)  
 [Release Planning](https://github.com/CMPUT301F17T20/Habitivity/wiki/Release-Planning-(part-4))  
 [Reuse Statement](https://github.com/CMPUT301F17T20/Habitivity/wiki/Reuse-Statement)  
-[Video Demo](https://www.youtube.com/watch?v=GA_2wp5vRrU)
+[Video Demo](https://drive.google.com/file/d/173l3-MlykbjwvfFZntQQEUEyD-D8jEWO/view)
